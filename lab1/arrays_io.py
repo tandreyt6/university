@@ -1,7 +1,7 @@
 import sys
 
-MIN_VALUE = -100
-MAX_VALUE = 100
+MIN_VALUE = -10000
+MAX_VALUE = 10000
 MAX_COUNT = 1000000
 
 def check_count(count):
